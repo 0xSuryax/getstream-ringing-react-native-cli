@@ -1,6 +1,7 @@
 # OSX
 #
 .DS_Store
+.env
 
 # Xcode
 #
@@ -32,6 +33,7 @@ local.properties
 *.hprof
 .cxx/
 *.keystore
+*google-services.json
 !debug.keystore
 .kotlin/
 
